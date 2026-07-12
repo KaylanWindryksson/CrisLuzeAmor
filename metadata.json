@@ -1,0 +1,6 @@
+{
+  "name": "Cris Pires - Reiki e Terapias",
+  "description": "Site profissional de Cris Pires para Reiki, terapias energéticas, espiritualidade e massagens terapêuticas, incluindo Formação em Reiki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
